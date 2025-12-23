@@ -1,0 +1,6 @@
+python-dotenv
+trafilatura
+Fastmcp
+langchain-groq
+langchain
+langchain-community
